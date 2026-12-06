@@ -41,8 +41,8 @@ export const SITE_CONFIG = {
     imageAlt: "Interior ruang tamu modern yang bersih dan tertata rapi",
   },
   contact: {
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6281807539727",
-    whatsappDisplay: "0818-0753-9727",
+    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
+    whatsappDisplay: "Menunggu nomor WhatsApp resmi",
     areaLabel: "Semarang dan sekitarnya",
     socials: [
       {
@@ -50,8 +50,6 @@ export const SITE_CONFIG = {
         handle: "@fastclean.semaran",
         url: "https://www.instagram.com/fastclean.semaran/",
       },
-      { platform: "TikTok", handle: "@fastclean (segera)", url: null },
-      { platform: "Facebook", handle: "Fastclean (segera)", url: null },
     ] as SocialLink[],
   },
 } as const;

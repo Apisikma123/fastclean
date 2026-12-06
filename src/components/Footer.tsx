@@ -118,7 +118,17 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border-subtle pt-6 text-xs text-ink-muted sm:flex-row sm:items-center">
           <p>&copy; {SITE_CONFIG.brandName}. Seluruh hak cipta dilindungi.</p>
-          <p>Jasa Cleaning Service Profesional - {SITE_CONFIG.serviceArea}</p>
+          <p>
+            Website oleh{" "}
+            <a
+              href="https://web-by-aga.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-ink transition-colors hover:text-brand"
+            >
+              Aga
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -12,6 +12,9 @@ export default function HomePage() {
   const canonicalUrl = `${SITE_CONFIG.siteUrl}/`;
   const cleanWa = normalizeIndonesianPhone(SITE_CONFIG.contact.whatsappNumber);
   const phoneIntl = cleanWa ? `+${cleanWa}` : undefined;
+  const socialUrls = SITE_CONFIG.contact.socials
+    .map((s) => s.url)
+    .filter((u): u is string => Boolean(u));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -24,6 +27,7 @@ export default function HomePage() {
     logo: `${SITE_CONFIG.siteUrl}${BRAND_KIT.assets.logoPrimary}`,
     image: `${SITE_CONFIG.siteUrl}/og-fastclean.png`,
     ...(phoneIntl ? { telephone: phoneIntl } : {}),
+    ...(socialUrls.length > 0 ? { sameAs: socialUrls } : {}),
     priceRange: "Rp100.000 - Rp180.000",
     areaServed: {
       "@type": "City",

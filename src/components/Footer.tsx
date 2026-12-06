@@ -97,7 +97,7 @@ export function Footer() {
                       <span className="text-brand">
                         <SocialIcon platform={social.platform} />
                       </span>
-                      <span>{social.platform}</span>
+                      <span>{social.handle}</span>
                     </a>
                   ) : (
                     <span className="inline-flex items-center gap-2.5">

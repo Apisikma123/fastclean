@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960" fill="none" role="img" aria-label="FASTCLEAN Brand Identity System Board">
+  <rect width="1440" height="960" fill="#09131D"/>
+
+  <text x="48" y="46" fill="#9FB2C3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.16em">FASTCLEAN IDENTITY SYSTEM</text>
+  <text x="1392" y="46" text-anchor="end" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.12em">SEMARANG / V2.0</text>
+
+  <!-- PANEL 1: PRIMARY LOGO COVER -->
+  <rect x="48" y="72" width="432" height="412" rx="18" fill="#FAFCFC"/>
+  <text x="76" y="106" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">PRIMARY LOCKUP</text>
+  <g transform="translate(120 240) scale(1.3)">
+    <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#0F2438"/>
+    <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#0F766E"/>
+    <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#14B8A6"/>
+    <text x="52" y="27" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.03em">FAST<tspan fill="#0F766E">CLEAN</tspan></text>
+    <text x="53" y="40" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.15em">CLEANING SERVICE</text>
+  </g>
+  <text x="76" y="458" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="500">Standalone geometric mark + wordmark</text>
+
+  <!-- PANEL 2: CONSTRUCTION GEOMETRY -->
+  <rect x="504" y="72" width="432" height="412" rx="18" fill="#0F1E2D" stroke="#1F364B" stroke-width="1"/>
+  <text x="532" y="106" fill="#9FB2C3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">CONSTRUCTION GRID</text>
+  <g transform="translate(612 166)">
+    <g stroke="#1F364B" stroke-width="1">
+      <line x1="0" y1="0" x2="216" y2="0"/>
+      <line x1="0" y1="54" x2="216" y2="54"/>
+      <line x1="0" y1="108" x2="216" y2="108"/>
+      <line x1="0" y1="162" x2="216" y2="162"/>
+      <line x1="0" y1="216" x2="216" y2="216"/>
+      <line x1="0" y1="0" x2="0" y2="216"/>
+      <line x1="54" y1="0" x2="54" y2="216"/>
+      <line x1="108" y1="0" x2="108" y2="216"/>
+      <line x1="162" y1="0" x2="162" y2="216"/>
+      <line x1="216" y1="0" x2="216" y2="216"/>
+    </g>
+    <line x1="175" y1="36" x2="141" y2="133" stroke="#14B8A6" stroke-width="1" stroke-dasharray="4 4" opacity="0.8"/>
+    <g transform="scale(4.5)">
+      <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#FFFFFF"/>
+      <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#14B8A6"/>
+      <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#5EEAD4"/>
+    </g>
+  </g>
+  <text x="532" y="458" fill="#9FB2C3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="500">48x48 grid / 3 modular strokes / 22 deg forward bevel</text>
+
+  <!-- PANEL 3: ALTERNATIVE LOCKUPS & FAVICON -->
+  <rect x="960" y="72" width="432" height="412" rx="18" fill="#F1F6F6"/>
+  <text x="988" y="106" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">VARIANTS &amp; FAVICON</text>
+
+  <rect x="988" y="132" width="376" height="84" rx="14" fill="#0F2438"/>
+  <g transform="translate(1066 150)">
+    <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#FFFFFF"/>
+    <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#14B8A6"/>
+    <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#5EEAD4"/>
+    <text x="52" y="27" fill="#F1F5F9" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.03em">FAST<tspan fill="#2DD4BF">CLEAN</tspan></text>
+    <text x="53" y="40" fill="#9FB2C3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="0.15em">CLEANING SERVICE</text>
+  </g>
+
+  <rect x="988" y="236" width="180" height="196" rx="14" fill="#FFFFFF" stroke="#DCE7E6" stroke-width="1"/>
+  <g transform="translate(988 274)">
+    <g transform="translate(62 8) scale(1.1667)">
+      <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#0F2438"/>
+      <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#0F766E"/>
+      <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#14B8A6"/>
+    </g>
+    <text x="90" y="92" text-anchor="middle" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.03em">FAST<tspan fill="#0F766E">CLEAN</tspan></text>
+    <text x="90" y="108" text-anchor="middle" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.15em">CLEANING SERVICE</text>
+  </g>
+
+  <rect x="1184" y="236" width="180" height="196" rx="14" fill="#FFFFFF" stroke="#DCE7E6" stroke-width="1"/>
+  <g transform="translate(1214 268)">
+    <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#0F2438"/>
+    <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#0F2438"/>
+    <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#0F2438" fill-opacity="0.55"/>
+  </g>
+  <g transform="translate(1286 268)">
+    <path d="M9 40V18C9 12.4772 13.4772 8 19 8H39L35.4 15.5H19C17.3431 15.5 16 16.8431 16 18.5V40H9Z" fill="#0F2438"/>
+    <path d="M19.5 22.5H35L31.4 29.5H19.5V22.5Z" fill="#0F766E"/>
+    <path d="M25.5 34.5C25.5 32.567 27.067 31 29 31H37.5C37.5 35.9706 33.4706 40 28.5 40H25.5V34.5Z" fill="#14B8A6"/>
+  </g>
+  <g transform="translate(1224 352) scale(0.6667)">
+    <rect width="48" height="48" rx="12" fill="#0F2438"/>
+    <path d="M12 38V19C12 14.0294 16.0294 10 21 10H37.5L34.4 16.5H21C19.6193 16.5 18.5 17.6193 18.5 19V38H12Z" fill="#FFFFFF"/>
+    <path d="M21 22.5H34.5L31.4 28.5H21V22.5Z" fill="#14B8A6"/>
+    <path d="M26 33.5C26 31.8431 27.3431 30.5 29 30.5H36.5C36.5 34.6421 33.1421 38 29 38H26V33.5Z" fill="#5EEAD4"/>
+  </g>
+  <g transform="translate(1278 360) scale(0.3333)">
+    <rect width="48" height="48" rx="12" fill="#0F2438"/>
+    <path d="M12 38V19C12 14.0294 16.0294 10 21 10H37.5L34.4 16.5H21C19.6193 16.5 18.5 17.6193 18.5 19V38H12Z" fill="#FFFFFF"/>
+    <path d="M21 22.5H34.5L31.4 28.5H21V22.5Z" fill="#14B8A6"/>
+    <path d="M26 33.5C26 31.8431 27.3431 30.5 29 30.5H36.5C36.5 34.6421 33.1421 38 29 38H26V33.5Z" fill="#5EEAD4"/>
+  </g>
+  <text x="1274" y="410" text-anchor="middle" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.5" font-weight="600">Mono / Mark / 32px / 16px</text>
+
+  <!-- PANEL 4: COLOR SYSTEM -->
+  <rect x="48" y="508" width="432" height="404" rx="18" fill="#FFFFFF"/>
+  <text x="76" y="542" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">COLOR SYSTEM</text>
+
+  <rect x="76" y="564" width="180" height="96" rx="12" fill="#0F766E"/>
+  <text x="90" y="624" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="700">Deep Teal</text>
+  <text x="90" y="644" fill="#CCFBF1" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="600">#0F766E</text>
+
+  <rect x="272" y="564" width="180" height="96" rx="12" fill="#0F2438"/>
+  <text x="286" y="624" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="700">Deep Navy</text>
+  <text x="286" y="644" fill="#9FB2C3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="600">#0F2438</text>
+
+  <rect x="76" y="676" width="116" height="88" rx="12" fill="#14B8A6"/>
+  <text x="88" y="730" fill="#09131D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700">Fresh Teal</text>
+  <text x="88" y="748" fill="#09131D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.5" font-weight="600">#14B8A6</text>
+
+  <rect x="206" y="676" width="116" height="88" rx="12" fill="#5EEAD4"/>
+  <text x="218" y="730" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700">Aqua Glint</text>
+  <text x="218" y="748" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.5" font-weight="600">#5EEAD4</text>
+
+  <rect x="336" y="676" width="116" height="88" rx="12" fill="#E6F4F1" stroke="#DCE7E6" stroke-width="1"/>
+  <text x="348" y="730" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5" font-weight="700">Mist Tint</text>
+  <text x="348" y="748" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10.5" font-weight="600">#E6F4F1</text>
+
+  <rect x="76" y="782" width="120" height="72" rx="12" fill="#FAFCFC" stroke="#DCE7E6" stroke-width="1"/>
+  <text x="88" y="824" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700">Clean White</text>
+  <text x="88" y="841" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="600">#FAFCFC</text>
+
+  <rect x="206" y="782" width="120" height="72" rx="12" fill="#F1F6F6" stroke="#DCE7E6" stroke-width="1"/>
+  <text x="218" y="824" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700">Surface Gray</text>
+  <text x="218" y="841" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="600">#F1F6F6</text>
+
+  <rect x="336" y="782" width="116" height="72" rx="12" fill="#475B6D"/>
+  <text x="348" y="824" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700">Slate Ink</text>
+  <text x="348" y="841" fill="#DCE7E6" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="600">#475B6D</text>
+
+  <text x="76" y="886" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="500">WCAG AA verified contrast across all surfaces</text>
+
+  <!-- PANEL 5: TYPOGRAPHY -->
+  <rect x="504" y="508" width="432" height="404" rx="18" fill="#FAFCFC"/>
+  <text x="532" y="542" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">TYPOGRAPHY</text>
+
+  <text x="532" y="646" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="96" font-weight="800" letter-spacing="-0.04em">Aa</text>
+  <text x="684" y="596" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="20" font-weight="700">Plus Jakarta Sans</text>
+  <text x="684" y="620" fill="#0F766E" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600">Primary Typeface</text>
+  <text x="684" y="644" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="500">400 / 500 / 600 / 700 / 800</text>
+
+  <line x1="532" y1="680" x2="908" y2="680" stroke="#DCE7E6" stroke-width="1"/>
+
+  <text x="532" y="720" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.02em">ABCDEFGHIJKLMN</text>
+  <text x="532" y="750" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="500">opqrstuvwxyz 0123456789</text>
+
+  <line x1="532" y1="780" x2="908" y2="780" stroke="#DCE7E6" stroke-width="1"/>
+
+  <text x="532" y="814" fill="#0F2438" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="700">Rumah Bersih, Nyaman, dan Wangi.</text>
+  <text x="532" y="840" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="400">Fallback sistem: ui-sans-serif, system-ui, sans-serif</text>
+  <text x="532" y="886" fill="#475B6D" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="500">Geometric clarity engineered for screen legibility</text>
+
+  <!-- PANEL 6: BRAND PROMISE -->
+  <rect x="960" y="508" width="432" height="404" rx="18" fill="#0F766E"/>
+  <text x="988" y="542" fill="#CCFBF1" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.14em">BRAND PROMISE</text>
+
+  <text x="988" y="628" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.03em">Responsif.</text>
+  <text x="988" y="676" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.03em">Detail.</text>
+  <text x="988" y="724" fill="#5EEAD4" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.03em">Bersih &amp; Wangi.</text>
+
+  <rect x="988" y="766" width="114" height="34" rx="10" fill="#115E59"/>
+  <text x="1045" y="788" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600">Semarang</text>
+
+  <rect x="1112" y="766" width="154" height="34" rx="10" fill="#FFFFFF"/>
+  <text x="1189" y="788" text-anchor="middle" fill="#0F766E" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="700">Booking Sekarang</text>
+
+  <text x="988" y="886" fill="#CCFBF1" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11" font-weight="500">FASTCLEAN / Jasa Cleaning Service Profesional</text>
+</svg>

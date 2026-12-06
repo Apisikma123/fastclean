@@ -29,7 +29,7 @@ export const SITE_CONFIG = {
       "Solusi cleaning service profesional untuk rumah, kost, apartemen, hingga perkantoran di Semarang dan sekitarnya.",
     primaryCta: "Chat WhatsApp",
     secondaryCta: "Lihat Layanan",
-    image: "/images/service-rumah.jpg",
+    image: "/images/service-rumah.webp",
     imageAlt:
       "Ruang keluarga modern yang bersih, rapi, dan terang bersama layanan Fastclean",
   },
@@ -37,7 +37,7 @@ export const SITE_CONFIG = {
     headline: "Tentang Fastclean",
     description:
       "Fastclean menyediakan jasa cleaning service untuk kebutuhan rumah tangga, kost, apartemen, perkantoran, hingga pelaku bisnis di Semarang dan sekitarnya dengan standar kerja yang rapi dan komunikatif.",
-    image: "/images/hero-cleaning.jpg",
+    image: "/images/service-rumah.webp",
     imageAlt: "Interior ruang tamu modern yang bersih dan tertata rapi",
   },
   contact: {

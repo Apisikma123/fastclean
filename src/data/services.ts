@@ -20,7 +20,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Rumah / Kontrakan",
     shortDescription:
       "Layanan pembersihan rumah atau kontrakan di Semarang dan sekitarnya.",
-    image: "/images/service-rumah.jpg",
+    image: "/images/service-rumah.webp",
     imageAlt: "Ruang keluarga rumah bersih dan wangi layanan jasa bersih rumah Semarang",
     priceAmount: 150000,
     priceUnit: "Harga mulai",
@@ -34,7 +34,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Kamar Kost",
     shortDescription:
       "Pembersihan kamar kost agar ruang istirahat tetap rapi, bersih, dan nyaman.",
-    image: "/images/service-kost.jpg",
+    image: "/images/service-kost.webp",
     imageAlt: "Kamar kost bersih dan rapi hasil layanan cleaning service Semarang Fastclean",
     priceAmount: 120000,
     priceUnit: "Harga mulai",
@@ -48,7 +48,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Kantor / Ruko",
     shortDescription:
       "Pembersihan area kerja kantor dan ruko agar selalu tertata dan representatif.",
-    image: "/images/service-kantor.jpg",
+    image: "/images/service-kantor.webp",
     imageAlt: "Ruang kantor dan ruko tertata rapi layanan cleaning service Semarang",
     priceAmount: 150000,
     priceUnit: "Harga mulai",
@@ -62,7 +62,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Apartemen",
     shortDescription:
       "Perawatan kebersihan unit apartemen agar tetap rapi, higienis, dan nyaman.",
-    image: "/images/service-apartemen.jpg",
+    image: "/images/service-apartemen.webp",
     imageAlt: "Unit apartemen bersih dan terang layanan jasa bersih apartemen Semarang",
     priceAmount: 180000,
     priceUnit: "Harga mulai",
@@ -76,7 +76,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Kamar Mandi",
     shortDescription:
       "Pembersihan khusus area kamar mandi agar bersih dan segar.",
-    image: "/images/service-kamar-mandi.jpg",
+    image: "/images/service-kamar-mandi.webp",
     imageAlt: "Kamar mandi dan toilet bersih bebas kerak layanan jasa cleaning kamar mandi",
     priceAmount: 100000,
     priceUnit: "Harga mulai",
@@ -90,7 +90,7 @@ export const SERVICES: ServicePackage[] = [
     name: "Lain-lain",
     shortDescription:
       "Layanan pembersihan area khusus sesuai kapasitas lokasi.",
-    image: "/images/service-tandon.jpg",
+    image: "/images/service-tandon.webp",
     imageAlt: "Tandon air bersih terawat layanan cleaning tandon air Semarang",
     imageClassName: "object-[center_22%]",
     priceAmount: null,

@@ -129,13 +129,13 @@ export function buildBookingMessage(
     `*Share loc maps* : ${mapsText}`,
     `*Catatan* : ${notesText}`,
     "",
-    "FASTCLEAN Customer Support",
+    "FASTCLEAN Semarang",
     "https://fastclean.my.id/",
     "",
-    "NB :",
-    "- Mohon periksa kembali hasil pembersihan sebelum tim meninggalkan lokasi agar area yang terlewat dapat langsung dibersihkan di tempat.",
-    "- Paket Rumah/Kontrakan, Kamar Kost, Kantor/Ruko, dan Apartemen ditujukan untuk pembersihan standar; untuk kerak membandel atau area khusus (tandon air, halaman, gudang) mohon konfirmasi Customer Service.",
-    "- Jadwal berlaku setelah dikonfirmasi oleh Customer Service FASTCLEAN.",
+    "Catatan Pemesanan:",
+    "- Cek area bersama petugas sebelum sesi selesai supaya bagian yang terlewat bisa langsung ditangani.",
+    "- Layanan paket mencakup pembersihan rutin harian; noda kerak berat atau pengerjaan khusus (tandon air, halaman, gudang) perlu disepakati terlebih dahulu.",
+    "- Pesanan baru terjadwal setelah tim FASTCLEAN mengonfirmasi ketersediaan waktu.",
   ].join("\n");
 }
 

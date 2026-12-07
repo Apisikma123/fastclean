@@ -2,6 +2,7 @@ import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { AboutSection } from "@/components/AboutSection";
 import { ServicesSection } from "@/components/ServicesSection";
+import { BookingSection } from "@/components/BookingSection";
 import { Footer } from "@/components/Footer";
 import { BRAND_KIT } from "@/data/brand";
 import { SERVICES } from "@/data/services";
@@ -91,6 +92,7 @@ export default function HomePage() {
         <HeroSection />
         <AboutSection />
         <ServicesSection />
+        <BookingSection />
       </main>
       <Footer />
     </>

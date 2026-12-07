@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Check, Clock, Users } from "@phosphor-icons/react/dist/ssr";
 import { SERVICES, formatRupiah } from "@/data/services";
-import { WhatsAppButton } from "./WhatsAppButton";
+import { ServiceBookButton } from "./ServiceBookButton";
 
 export function ServicesSection() {
   return (
@@ -95,11 +95,7 @@ export function ServicesSection() {
 
                 <div className="mt-auto pt-5">
                   <div className="border-t border-border-subtle pt-4">
-                    <WhatsAppButton
-                      serviceName={service.name}
-                      label="Booking Sekarang"
-                      className="inline-flex h-11 w-full items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-brand px-4 text-sm font-semibold text-white transition-colors hover:bg-brand-hover active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
-                    />
+                    <ServiceBookButton serviceName={service.name} />
                   </div>
                 </div>
               </div>

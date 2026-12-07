@@ -105,8 +105,7 @@ export function Footer() {
                         <SocialIcon platform={social.platform} />
                       </span>
                       <span>
-                        {social.platform}{" "}
-                        <span className="text-xs opacity-80">(Segera)</span>
+                        {social.platform}: {social.handle}
                       </span>
                     </span>
                   )}

@@ -47,8 +47,18 @@ export const SITE_CONFIG = {
     socials: [
       {
         platform: "Instagram",
-        handle: "@fastclean.semaran",
-        url: "https://www.instagram.com/fastclean.semaran/",
+        handle: "@fastclean.semarang",
+        url: "https://www.instagram.com/fastclean.semarang/",
+      },
+      {
+        platform: "TikTok",
+        handle: "@fastclean_smg",
+        url: "https://www.tiktok.com/@fastclean_smg",
+      },
+      {
+        platform: "Facebook",
+        handle: "Fast Cleaning",
+        url: null,
       },
     ] as SocialLink[],
   },
@@ -58,6 +68,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Beranda", href: "#beranda" },
   { label: "Tentang", href: "#tentang" },
   { label: "Layanan", href: "#layanan" },
+  { label: "Booking", href: "#booking" },
   { label: "Kontak", href: "#kontak" },
 ];
 

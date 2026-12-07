@@ -58,7 +58,7 @@ export const SITE_CONFIG = {
       {
         platform: "Facebook",
         handle: "Fast Cleaning",
-        url: null,
+        url: "https://www.facebook.com/search/top/?q=Fast%20Cleaning",
       },
     ] as SocialLink[],
   },

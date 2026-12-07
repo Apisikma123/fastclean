@@ -41,8 +41,8 @@ export const SITE_CONFIG = {
     imageAlt: "Interior ruang tamu modern yang bersih dan tertata rapi",
   },
   contact: {
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
-    whatsappDisplay: "Menunggu nomor WhatsApp resmi",
+    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "62895703223563",
+    whatsappDisplay: "+62 895-7032-23563",
     areaLabel: "Semarang dan sekitarnya",
     socials: [
       {

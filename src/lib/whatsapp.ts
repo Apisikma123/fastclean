@@ -134,8 +134,8 @@ export function buildBookingMessage(
     "",
     "NB :",
     "- Mohon periksa kembali hasil pembersihan sebelum tim meninggalkan lokasi agar area yang terlewat dapat langsung dibersihkan di tempat.",
-    "- Paket Rumah/Kontrakan, Kamar Kost, Kantor/Ruko, dan Apartemen ditujukan untuk pembersihan standar; untuk kerak membandel atau area khusus (tandon air, halaman, gudang) mohon konfirmasi admin.",
-    "- Jadwal berlaku setelah dikonfirmasi oleh admin FASTCLEAN.",
+    "- Paket Rumah/Kontrakan, Kamar Kost, Kantor/Ruko, dan Apartemen ditujukan untuk pembersihan standar; untuk kerak membandel atau area khusus (tandon air, halaman, gudang) mohon konfirmasi Customer Service.",
+    "- Jadwal berlaku setelah dikonfirmasi oleh Customer Service FASTCLEAN.",
   ].join("\n");
 }
 
